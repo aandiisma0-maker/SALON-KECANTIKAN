@@ -1,0 +1,26 @@
+LETAKKAN FILE DRIVER MYSQL DI SINI
+===================================
+
+Project ini butuh 1 file driver JDBC MySQL bernama persis:
+
+    mysql-connector-j.jar
+
+Taruh file tersebut di folder "lib" ini (folder yang sama dengan file
+BACA_INI.txt ini berada), supaya project langsung bisa dijalankan.
+
+Cara mendapatkan filenya:
+1. Buka https://dev.mysql.com/downloads/connector/j/
+2. Pilih "Platform Independent" pada Operating System, lalu download
+   file ZIP/TAR.
+3. Ekstrak, akan ada file seperti "mysql-connector-j-9.x.x.jar".
+4. Copy file itu ke folder lib/ ini, lalu UBAH NAMANYA menjadi:
+       mysql-connector-j.jar
+   (supaya cocok dengan classpath yang sudah diatur di project ini)
+
+Setelah file diletakkan, buka project di NetBeans, klik kanan project
+-> Clean and Build, lalu jalankan (F6). Tidak perlu setting apapun lagi.
+
+Catatan: file driver ini tidak disertakan langsung dalam paket karena
+tidak bisa diunduh dari lingkungan tempat project ini dibuat (tanpa
+akses internet). Ini satu-satunya file yang perlu Anda tambahkan
+sendiri secara manual.
